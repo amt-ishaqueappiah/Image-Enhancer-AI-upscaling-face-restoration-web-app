@@ -1,0 +1,19 @@
+# CPU-friendly image enhancement stack
+# Install with:  pip install -r requirements.txt
+#
+# Supported Python: 3.9 - 3.13
+# Python 3.14 is not supported yet because this stack requires numpy<2.0 and
+# NumPy 1.26 does not provide Windows wheels for Python 3.14.
+#
+# NOTE: install the CPU build of torch first (see setup instructions),
+# otherwise pip may try to pull a large CUDA/GPU version.
+
+torch
+torchvision
+numpy<2.0          # basicsr/gfpgan are not yet compatible with numpy 2.x
+opencv-python
+gradio>=4.0
+realesrgan
+gfpgan
+basicsr
+facexlib

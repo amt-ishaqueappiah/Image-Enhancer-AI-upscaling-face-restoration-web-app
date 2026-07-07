@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Downloaded AI model weights (large binaries, fetched on first run)
+models/
+gfpgan/weights/
+weights/
+*.pth
+*.partial
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command py -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command python -ErrorAction SilentlyContinue)",
+      "Read(//c/windows/**)",
+      "PowerShell(Remove-Item \"C:\\\\windows\\\\py.exe\" -Force -Confirm:$false)",
+      "PowerShell(winget install --id Python.Python.3.12 -e --source winget --accept-package-agreements --accept-source-agreements)",
+      "Bash(\"/c/Users/IshaqueAppiah/AppData/Local/Programs/Python/Python312/python.exe\" -m venv .venv)",
+      "Bash(.venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(.venv/Scripts/pip.exe install *)",
+      "Bash(.venv/Scripts/python.exe -c \"from basicsr.archs.rrdbnet_arch import RRDBNet\")",
+      "Bash(.venv/Scripts/python.exe -c \"import gfpgan; import realesrgan; import facexlib; print\\('OK'\\)\")",
+      "Bash(timeout 30 .venv/Scripts/python.exe app.py)",
+      "Bash(.venv/Scripts/python.exe app.py)",
+      "Bash(kill %1)",
+      "Bash(cat /tmp_app_run.log)",
+      "Bash(.venv/Scripts/python.exe -u app.py)",
+      "PowerShell(Get-CimInstance Win32_Process -Filter \"Name = 'python.exe'\")",
+      "PowerShell(Stop-Process -Id 36632,37912,18324,37372 -Force -ErrorAction SilentlyContinue)",
+      "Bash(cd \"/c/Users/IshaqueAppiah/Desktop/project\" && find . -iname \"*.pth*\" -not -path \"./.venv/*\" 2>&1 *)",
+      "Read(//c/Users/IshaqueAppiah/.cache/**)"
+    ],
+    "additionalDirectories": [
+      "C:\\windows"
+    ]
+  }
+}
