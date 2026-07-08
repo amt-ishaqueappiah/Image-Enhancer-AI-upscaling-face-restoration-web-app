@@ -19,7 +19,9 @@
       "PowerShell(Get-CimInstance Win32_Process -Filter \"Name = 'python.exe'\")",
       "PowerShell(Stop-Process -Id 36632,37912,18324,37372 -Force -ErrorAction SilentlyContinue)",
       "Bash(cd \"/c/Users/IshaqueAppiah/Desktop/project\" && find . -iname \"*.pth*\" -not -path \"./.venv/*\" 2>&1 *)",
-      "Read(//c/Users/IshaqueAppiah/.cache/**)"
+      "Read(//c/Users/IshaqueAppiah/.cache/**)",
+      "Bash(.venv/Scripts/python.exe -m py_compile app.py)",
+      "Bash(git add *)"
     ],
     "additionalDirectories": [
       "C:\\windows"
